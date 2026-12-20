@@ -18,8 +18,8 @@
     },
     {
       "path": "data/anime/anime_songs.csv",
-      "bytes": 4985023,
-      "sha256": "eed8cc2f4501c267b04fbfb0b600dde1ca133c23e00d2902db0d3fd5ef590628"
+      "bytes": 4986363,
+      "sha256": "c30e7ca05c6ce767351e18f012bc535b5bdcf741ef99d453dc3580dfb4134809"
     },
     {
       "path": "data/bootstrap/megalist_bootstrap.csv",
@@ -28,8 +28,8 @@
     },
     {
       "path": "data/children_childhood/children_childhood_10000.csv",
-      "bytes": 5772125,
-      "sha256": "3a9575de3203d8f16df2c2daa6b88f0c547e244e7c9a38cd83f6af82213d4146"
+      "bytes": 5793878,
+      "sha256": "5ac210d2c761a2417eb3490f0b70ffe93019ea1c42a4aa89ced49d4d369d9bf0"
     },
     {
       "path": "data/classical/classical_10000.csv",
@@ -49,387 +49,387 @@
     {
       "path": "data/countries/ad_andorra_top1000.csv",
       "bytes": 223862,
-      "sha256": "d64ba1aafb1236e835b20c324e004f33dfd98d6693387b6a9549522a4bc4b868"
+      "sha256": "dff5a917a521aa468820ceb934b0f01ccb69f76af8cce54e2f2d7c3dc9cef08e"
     },
     {
       "path": "data/countries/ae_united_arab_emirates_top1000.csv",
-      "bytes": 914413,
-      "sha256": "441e33d8be5383341c542f738ec5b442279cc675c1317f7e23ceb64bde5546d1"
+      "bytes": 914746,
+      "sha256": "e63e951a1fa35249d4511a221726743834a979c376316034dbb7a49a0b8a4d4d"
     },
     {
       "path": "data/countries/ar_argentina_top1000.csv",
-      "bytes": 895545,
-      "sha256": "4a778869a1be20c32a30fa77db788c2df3f93803b17b5e8afc2175d0d078aa28"
+      "bytes": 895530,
+      "sha256": "2a9acaa1a7228708b34f81cd44797fb7b5f9a49f164cf96c6d748b5f877783f7"
     },
     {
       "path": "data/countries/at_austria_top1000.csv",
-      "bytes": 888334,
-      "sha256": "c40efd307417359c138b0c194fa848a0d0727413185ac9289ceabca4fb57128e"
+      "bytes": 888338,
+      "sha256": "594e030de28a060bb0c1c62737c50c67bdfc3f69d3925ae03aa8c2b6b46e68c0"
     },
     {
       "path": "data/countries/au_australia_top1000.csv",
-      "bytes": 901706,
-      "sha256": "d89f607acd8766fea2798c6bafc9a9af7fa94880c94809e4f3de0b302e72e374"
+      "bytes": 902059,
+      "sha256": "ef8877b4e49c5080c25e4e38671b994aee87a9b509265bfdb9b21f0fc9651b22"
     },
     {
       "path": "data/countries/be_belgium_top1000.csv",
-      "bytes": 894170,
-      "sha256": "5c752800fbbd0505c79a27b80dd29f8ad0e142d00b5966bf7738460e5cd24805"
+      "bytes": 894523,
+      "sha256": "5fa00eb5dc6c56b1cfdb8dd1733cc30db65aeef1cb1bbce53e73e6ef39a6f3ab"
     },
     {
       "path": "data/countries/bg_bulgaria_top1000.csv",
-      "bytes": 892626,
-      "sha256": "9d8fa77eca70e4d01434bde8201eb575d58fb6cdb43be2c64c5599f73ff445d0"
+      "bytes": 892621,
+      "sha256": "c672f0eb75edc4638c4450b478f8105f0de559a0b9e292ea0f2db56da782f62c"
     },
     {
       "path": "data/countries/bo_bolivia_top1000.csv",
-      "bytes": 888700,
-      "sha256": "a058a520dad06da3a6ef91afa41a261368fe7cf38f8192dc10aabbc7f074d4df"
+      "bytes": 888682,
+      "sha256": "645cc6be1eaf4380827ba614681a6be725c28366bba944483409dd9c23389b25"
     },
     {
       "path": "data/countries/br_brazil_top1000.csv",
-      "bytes": 902226,
-      "sha256": "78e1bf3097becb35f50969565546577a6c113456a5b212825a9a5c7c86a5da71"
+      "bytes": 902230,
+      "sha256": "c5248d9c8968607921fbaa17e2165807efac288597509b7f6976250d99ee40d8"
     },
     {
       "path": "data/countries/by_belarus_top1000.csv",
-      "bytes": 884910,
-      "sha256": "8cc20de84dab5766f6d468410639e80cdcd93d914ad7ea164b9ae4afdfb7cda6"
+      "bytes": 884890,
+      "sha256": "84f2d19f35f24177ea4537e1f3e4f2140b24dc5b605c6877bee82c49e74fe6f7"
     },
     {
       "path": "data/countries/ca_canada_top1000.csv",
-      "bytes": 898521,
-      "sha256": "86ef3c2547785d4212b8539c1fbd62a125d96bd225276dd6ad574f745c2e4969"
+      "bytes": 898881,
+      "sha256": "b6d0b6280498df27c991fac20bff285ab66bb135dcd9bf43ad8d05c0d2b723d5"
     },
     {
       "path": "data/countries/ch_switzerland_top1000.csv",
-      "bytes": 897342,
-      "sha256": "be59b6ce52566687eef7b4bdddbd2bd9a01e38acefa49906e53d3091af7701d8"
+      "bytes": 897341,
+      "sha256": "a848748ab86c8a511062c00a7713c40b04c13718cedd8508116f5190dd6801bf"
     },
     {
       "path": "data/countries/cl_chile_top1000.csv",
-      "bytes": 889671,
-      "sha256": "4a35f85d1a00e68baebce56e8625544c3358d1a5f40543281b1377314c0f692f"
+      "bytes": 889665,
+      "sha256": "b54dc9a4eff8d650de0d8f7b648337c5378de1b10d0b12fd0d980e0a0a852697"
     },
     {
       "path": "data/countries/co_colombia_top1000.csv",
-      "bytes": 895448,
-      "sha256": "a8743ccb9ff1cfaaa1f8c20c1672b981c93720abd4941b34538b841321bff2d8"
+      "bytes": 895422,
+      "sha256": "97de954773d730cb0b8f728dc4d2392faf89f31de306eeb7c420d87d97798c98"
     },
     {
       "path": "data/countries/cr_costa_rica_top1000.csv",
-      "bytes": 892650,
-      "sha256": "fba2da9fd408c6de19aa3b53c60c255ac64c514d0a78264b29617b41fb073916"
+      "bytes": 892599,
+      "sha256": "489dfdea2a659dbd6e59e54980e2cacffffd680bc345629c2765602cba3d8425"
     },
     {
       "path": "data/countries/cy_cyprus_top1000.csv",
       "bytes": 881132,
-      "sha256": "3980c5a8c1601d9a07f737e2fad3dab2f89648ac7eef4fcce174ed0b17903443"
+      "sha256": "832b83c7e4cc0352b53e2ad6cab34fcdb70da232de3a0384eaec441253828400"
     },
     {
       "path": "data/countries/cz_czech_republic_top1000.csv",
-      "bytes": 898882,
-      "sha256": "d149cf889d9310d214ed48a1046591efcb85097c977fdab35e2f8efe4b97233b"
+      "bytes": 898879,
+      "sha256": "f60db6565beae7ed25f76750b5150521d29fca69049c5a4d7942ab081a5cd9b4"
     },
     {
       "path": "data/countries/de_germany_top1000.csv",
-      "bytes": 895050,
-      "sha256": "dbf5fc67c9cd6f672dd2bc69d76ccec11fe866e844511e4692e1617403300f3c"
+      "bytes": 895043,
+      "sha256": "4cceb445e5fe24a609ef8446560d0262c49014f3c7b531cee68061167439f666"
     },
     {
       "path": "data/countries/dk_denmark_top1000.csv",
-      "bytes": 887948,
-      "sha256": "b45727156a05673ba2fa3dc1ae9e8600fbe3a79c7c0c9678688ecd14f5d1eb91"
+      "bytes": 887961,
+      "sha256": "89db5533bbd80b239b92f5f2ba97fb81aed2a819b88081ab74b02704cd5a874d"
     },
     {
       "path": "data/countries/do_dominican_republic_top1000.csv",
-      "bytes": 909014,
-      "sha256": "db9286f19b8cf2b0583aee092b6bcfe081f80ed048a68b075854a8b0a6f2b288"
+      "bytes": 908993,
+      "sha256": "3f9a81cf79cf16b2d424f8de976f9d0ac4b523eaf68a90f1d0450764d95c55e9"
     },
     {
       "path": "data/countries/ec_ecuador_top1000.csv",
-      "bytes": 888446,
-      "sha256": "3221d8fdf6bbf566c2b5f9400787c3fa0c7113c87fea6a4571a164782b3facfd"
+      "bytes": 888431,
+      "sha256": "f8f9949d69bcebd44ec9c3d6200feead6c4d778d9318896fa596c0a4eea246aa"
     },
     {
       "path": "data/countries/ee_estonia_top1000.csv",
-      "bytes": 885372,
-      "sha256": "beba119e917df3be9d9b5666dcccfb2913d8582048816603fcf089bb1740b2f5"
+      "bytes": 885381,
+      "sha256": "a93255524749bf13ac0721268d1e14b4942ab4a93b3343963dfb334c7541c17d"
     },
     {
       "path": "data/countries/eg_egypt_top1000.csv",
-      "bytes": 892812,
-      "sha256": "f96c0a6b7a0b19860e69dec4c33b50db8f364003431250b9fb6de250aa2b1fa4"
+      "bytes": 892759,
+      "sha256": "144268b54cb558a2f223621bd452892c37dd122aaa575ca42c5685255b12b6c4"
     },
     {
       "path": "data/countries/es_spain_top1000.csv",
-      "bytes": 886314,
-      "sha256": "802090f4f1f859967e170aec0b4d301ff15a18655858cdc1e9ba1ea88279c6a5"
+      "bytes": 886292,
+      "sha256": "cd1d795fb06ede88acf30778bd060583e60c55daf438eb781b100f14a691dd3f"
     },
     {
       "path": "data/countries/fi_finland_top1000.csv",
-      "bytes": 884034,
-      "sha256": "ff3495d1f4a5a503e91109a914c936612009917eb70a75a6a96c4a6fc3850bfc"
+      "bytes": 884043,
+      "sha256": "0f5541fbbf8a91de495d5ad0df7bcb902f4d57944df3662255b9c1c2d85f78c9"
     },
     {
       "path": "data/countries/fr_france_top1000.csv",
-      "bytes": 882588,
-      "sha256": "5b0e95eca8f5e7de19acc9c6521bfcbabf299acc95372ec7141201a3c3d14008"
+      "bytes": 882923,
+      "sha256": "719abebbad07ab97c78c73baa06430e172daadbc8985c8f4f6f821e6b2de0af0"
     },
     {
       "path": "data/countries/gb_united_kingdom_top1000.csv",
-      "bytes": 914820,
-      "sha256": "97749f2e7748986ef330736377a6501dfc06d3c30ebba1b5d02f9184bf1f0f68"
+      "bytes": 914804,
+      "sha256": "b81ae96c4f881015f4d69b302f1eaba73f45129939a4bba76421ed76201e73f1"
     },
     {
       "path": "data/countries/gr_greece_top1000.csv",
-      "bytes": 878672,
-      "sha256": "57139d420c3fdd0efebd199edf0969bd0e062d62bc5ae06a4fd806c255528ccc"
+      "bytes": 878648,
+      "sha256": "e050facdabe3a2a7f655c9fb389f7e3632c04b7e176236e6f04e343b118466d3"
     },
     {
       "path": "data/countries/gt_guatemala_top1000.csv",
-      "bytes": 892143,
-      "sha256": "d8fcfa4cc53ce14d80fdfc004420849456353799d0864126218a364fba42c1c2"
+      "bytes": 892123,
+      "sha256": "91f01b415755dc88e917e9232de321fe78caac6dd1e5ae137608b96522b737e3"
     },
     {
       "path": "data/countries/hk_hong_kong_top1000.csv",
-      "bytes": 892280,
-      "sha256": "4d5a7f9ad12af2203e8bea28b88f8ea701aa0172b4b10333a5a1cd0979d3ec6b"
+      "bytes": 892258,
+      "sha256": "b871d191ce595162207f9dbac623b938c1b9abf7b2f7555a244f3a69bf227d55"
     },
     {
       "path": "data/countries/hn_honduras_top1000.csv",
-      "bytes": 888449,
-      "sha256": "374d2d69bf702259d811a1ecba2c00ba08a0c163c6dc1f3618c36df8c2b5a4f6"
+      "bytes": 888426,
+      "sha256": "e7fa475cb180f47de452c181ded4007ea4148aa97285e7a13adde4cab4436d6c"
     },
     {
       "path": "data/countries/hu_hungary_top1000.csv",
-      "bytes": 887714,
-      "sha256": "122ef5b185cef87f4f38bf31f5a4381b3a7aec7a56c3fc1471f843d65eae23f7"
+      "bytes": 887681,
+      "sha256": "e3875d70576c2fe4f998ad732b2a6f871591896ee8579d8e83bf0e21f1709567"
     },
     {
       "path": "data/countries/id_indonesia_top1000.csv",
-      "bytes": 893075,
-      "sha256": "120642c483ef4686f285a052848ed4a35db595d751256f930a7e7e05084a3f00"
+      "bytes": 893051,
+      "sha256": "ecc6fdc714b6c8b523708effa237146586b65cc75affd13df2e19f3e4dfa176c"
     },
     {
       "path": "data/countries/ie_ireland_top1000.csv",
-      "bytes": 895970,
-      "sha256": "c11096d279d43b3b84a710c48c1c8c89e8a29c99c0d418821a82f61eb7e4a6d0"
+      "bytes": 896304,
+      "sha256": "c30c0b7437fae785ffc7c8abca349d87e32fa47fcc924f37d10e35371f2333dc"
     },
     {
       "path": "data/countries/il_israel_top1000.csv",
-      "bytes": 887896,
-      "sha256": "f754bd017c7a0ef8f77a4470d86f545f397c6b835caf2efe528d64e23e5110fa"
+      "bytes": 887872,
+      "sha256": "72cce044b7a5472fd37c3858417defa679056b5e2d41b3a0e8379f6d12b96602"
     },
     {
       "path": "data/countries/in_india_top1000.csv",
       "bytes": 901421,
-      "sha256": "e257bce45909cc811f9a9093260c722436c4671239446a1b787a0b577a1c20e6"
+      "sha256": "d1f101e964994cd7929bf25f8ae9ac2ec70abe74f4f5e732360ba951d0cf2ead"
     },
     {
       "path": "data/countries/index.json",
       "bytes": 57585,
-      "sha256": "8d42254ca8baf9890e6620084984b6eb9f057d57c42ae5fb4de2a980d0ca62cd"
+      "sha256": "89fa0baf9f8e8f5fe0d7d00261c222d47174fa6e091206e9c83bd37742e18e33"
     },
     {
       "path": "data/countries/is_iceland_top1000.csv",
-      "bytes": 891316,
-      "sha256": "5f968a4cc1c80fa1494274234910fafb771f6a7f256661acfb6d59ea6e59ec75"
+      "bytes": 891314,
+      "sha256": "e3c4586c6bea83e4fea0015f338b9f11df1d68512d3b8c7c9855c5f67ba95afd"
     },
     {
       "path": "data/countries/it_italy_top1000.csv",
-      "bytes": 888843,
-      "sha256": "c5d880a15994d83f96d5283987966aea7e7150fcf31e9298d4d4f42f729ef773"
+      "bytes": 888815,
+      "sha256": "2a8469ce6711852a4766d531b9ac7a3aa4d3c9ec7eb3d13b4269af89940ed91b"
     },
     {
       "path": "data/countries/jp_japan_top1000.csv",
-      "bytes": 880336,
-      "sha256": "6393d63cf37f6c7993c3127673a0e3244f27531c8e8c91f7781366e1821d4800"
+      "bytes": 880303,
+      "sha256": "945b96582e57c72a64fba42a55952c76de3728761f78c4afe2ecfb4fc9628aea"
     },
     {
       "path": "data/countries/kr_south_korea_top1000.csv",
-      "bytes": 894462,
-      "sha256": "10ffae9e69803e12b175e2719fc5cd306df5850c085020e8afa75cc9d65db61b"
+      "bytes": 894432,
+      "sha256": "8f4583140b64c3abbfe883d633da806535d0a3aa3b096583ab150cc3931a7adc"
     },
     {
       "path": "data/countries/kz_kazakhstan_top1000.csv",
-      "bytes": 889155,
-      "sha256": "30b8744bc6936963192bad3aac4f95e42509554fd847461ba43ef06d0a443a84"
+      "bytes": 889134,
+      "sha256": "591cc8aa9bd2dbf30963c8c1808efab98528bcec81aaba6ec772c54332f051ff"
     },
     {
       "path": "data/countries/lt_lithuania_top1000.csv",
-      "bytes": 893834,
-      "sha256": "3030e015189a8ca8b695cdf0ab1bd0d6b1ac687461a47dfaceae73a2d66520f5"
+      "bytes": 893817,
+      "sha256": "5462e5312706d3fca96208887938a32023d253440697241c45236390c3a85799"
     },
     {
       "path": "data/countries/lu_luxembourg_top1000.csv",
-      "bytes": 897632,
-      "sha256": "729573393d5ee14990f4081a062e9acf74370ba4142c229177c2ab08b1c8ed9f"
+      "bytes": 897631,
+      "sha256": "0a42e9e71ed0054d3e9bd286d8e09d4d1ee1099778b3766bfff9dd3ae0f7daa3"
     },
     {
       "path": "data/countries/lv_latvia_top1000.csv",
-      "bytes": 884558,
-      "sha256": "668e5a8da767b3ae76fef491e50f182d17a32868f55029640c9022ed5b43a194"
+      "bytes": 884577,
+      "sha256": "e90ca19cfc55930c1fc5d591a1affb3ba3c6e871a0fd0e6de31f72eb52ce5054"
     },
     {
       "path": "data/countries/ma_morocco_top1000.csv",
-      "bytes": 878370,
-      "sha256": "20cde7b09689d5f6a4ba22174702a26b8aab3adb498f0c6926d04ed26a3c6abc"
+      "bytes": 878340,
+      "sha256": "bef22a901b2fd7b2eefdeb64998deb9888d4a920b5cba53989346f22d7d631e2"
     },
     {
       "path": "data/countries/mt_malta_top1000.csv",
       "bytes": 881244,
-      "sha256": "6d192515892bbf5a241e3928494adfb3c573b303f0c5237052c38cc6c3585ed9"
+      "sha256": "e138cd6e966d21bed0475f61f679c55c5dca9830e647ded8c5877f57ff0399fc"
     },
     {
       "path": "data/countries/mx_mexico_top1000.csv",
-      "bytes": 889046,
-      "sha256": "5a7090ae40e5a0e0acc1d6881fe0ffae0e57107b52cb12a959835f024d4cb770"
+      "bytes": 889016,
+      "sha256": "11e499b8a73a0500d0e3cf8eec8536b6a1002b1c3b3496f2b53e7a230146dd55"
     },
     {
       "path": "data/countries/my_malaysia_top1000.csv",
-      "bytes": 891885,
-      "sha256": "49585845c28f541c48452706b5c04670218b14478a66f98080d21692318900a3"
+      "bytes": 891878,
+      "sha256": "1c2c81342b55a24891138ebc1f976d247f6646780d8b5c64ed78caa9d83f1eb2"
     },
     {
       "path": "data/countries/ng_nigeria_top1000.csv",
-      "bytes": 886820,
-      "sha256": "878d48be27f7f87a53cf2200ce05c967f4473f3fd672d3a04223551591842637"
+      "bytes": 887434,
+      "sha256": "1c51aaeebe992737c66caf3dca65a6268fb4034a0ec45664f9f10258240f3e12"
     },
     {
       "path": "data/countries/ni_nicaragua_top1000.csv",
-      "bytes": 890234,
-      "sha256": "f2ae05678e6e43f91728fbdc47a9dfce54f0d2483a350081a0b2a051fdae9240"
+      "bytes": 890190,
+      "sha256": "4ec7dc143c559bd72d6829d9d2affdb77e033e8b75b98aa9910471a0c072011f"
     },
     {
       "path": "data/countries/nl_netherlands_top1000.csv",
-      "bytes": 899724,
-      "sha256": "c52de5c3330f76a9563cb64b33f6ccb207c12e6a4fce714b5bb727e7b7ee9e47"
+      "bytes": 899706,
+      "sha256": "5f49d25c30884b98a3960a752b8405013b662ec61a8b5209a28ed549f90d60fe"
     },
     {
       "path": "data/countries/no_norway_top1000.csv",
-      "bytes": 891145,
-      "sha256": "f19a19dfcb2bf5856f2566f1d00ca6caa710356368475de50e824f59856b2831"
+      "bytes": 891168,
+      "sha256": "33c1bbd95256c81a13169b7207b634681f73d65121b6f7ad32953fd497f68faf"
     },
     {
       "path": "data/countries/nz_new_zealand_top1000.csv",
-      "bytes": 904870,
-      "sha256": "3cb72529888c9bcaf58b62dded3928c2ae4d6e986f20913aab850d496ce86573"
+      "bytes": 905213,
+      "sha256": "fb0f1b44e6ba6bdc85a477bcd849f639836830bd7127696262a437e5d4544ede"
     },
     {
       "path": "data/countries/pa_panama_top1000.csv",
-      "bytes": 888750,
-      "sha256": "ea448643b0b49e21197d51ebfa0cbb0bbeda76f83a52e8fd6da1ecdf8876d142"
+      "bytes": 888743,
+      "sha256": "14680e05e1cef327664a4caf381dc1c921c04cdf2f6d80065bc7eb083a9228ce"
     },
     {
       "path": "data/countries/pe_peru_top1000.csv",
-      "bytes": 885843,
-      "sha256": "c0948c2c81b1e9d0fe6d48b99cd0dee7831f06cbc792e64c513e6392713d7e01"
+      "bytes": 885829,
+      "sha256": "5f6445a21c053796d2112d17f4608180f02e56357ebe80fddc065d9c0232cdcd"
     },
     {
       "path": "data/countries/ph_philippines_top1000.csv",
-      "bytes": 901331,
-      "sha256": "2d412335d1fce7e77840a95c0e4651bb4165a686699a173cb2309f1dfa6cf22b"
+      "bytes": 901300,
+      "sha256": "9dade2eb8fa2e29a51d1f39481488b894d401a957fd1a973bcbe4a00e52db9a7"
     },
     {
       "path": "data/countries/pk_pakistan_top1000.csv",
-      "bytes": 891651,
-      "sha256": "a9c791f84739a4e4e786255b65771775b4e1f08c3853c08d1617eebeedb032b9"
+      "bytes": 891624,
+      "sha256": "b942802a9ce2f53bdf975d31d1d9a88e2f5d294a2c5f3436a61e031538ddd197"
     },
     {
       "path": "data/countries/pl_poland_top1000.csv",
-      "bytes": 899867,
-      "sha256": "a76ca5440f662cd46ed88c71ddf162cc9c16a68dcf58cb9ac3b9fd26a7d574b4"
+      "bytes": 899479,
+      "sha256": "ef3366f03b373e00fc9ae12be38af987bccd1c1639d70c5cb4e0c253211a8492"
     },
     {
       "path": "data/countries/pt_portugal_top1000.csv",
-      "bytes": 892721,
-      "sha256": "89831595b1d9a102320ae2e1698ae2f1afe3cca8107020f95acd2633e28ca4dc"
+      "bytes": 892717,
+      "sha256": "66a80db0f78089d92ef7796c8f3eda7cdd6121328432a128e963de2c4a1af177"
     },
     {
       "path": "data/countries/py_paraguay_top1000.csv",
-      "bytes": 891800,
-      "sha256": "bcfcd7b6cf67a83cfbf53a7223354ee0cc4be1f5b35715977defcbfee77cb96c"
+      "bytes": 891784,
+      "sha256": "6b032d49d413b7c392f66c8073b03f2c13e9352ed2cecbdf605ca573d122fee3"
     },
     {
       "path": "data/countries/ro_romania_top1000.csv",
-      "bytes": 886393,
-      "sha256": "50a3febd4697179332823c20465f253d555664bc2a82c932d773674b271b239b"
+      "bytes": 886718,
+      "sha256": "79d1a5c4d61dca3f8e7afff4a394b046703cc5240e18f3a972f067cb2e02dd8c"
     },
     {
       "path": "data/countries/ru_russia_top1000.csv",
       "bytes": 882793,
-      "sha256": "366c02500ca70cedb28660d7be9be2d7f1ae71fa3d3f749e44a6e3c6d00a791e"
+      "sha256": "cdaa8b89ab5a3f9415175ce0f83cb1e6e2b9e3667fdda5ffd1b62f78453719bc"
     },
     {
       "path": "data/countries/sa_saudi_arabia_top1000.csv",
-      "bytes": 902191,
-      "sha256": "1f9f74f6ba8948374a368ea054ec0133e9b473f4f628bc59efee8355dc9d64f7"
+      "bytes": 902180,
+      "sha256": "f53ebfc667fc6bb01ebe72465c6bd3a88d9889b7db2792f15e0a6030f30d076c"
     },
     {
       "path": "data/countries/se_sweden_top1000.csv",
-      "bytes": 890265,
-      "sha256": "86526c1a14ff2af21665a5c648a27f5258a7eb2353652123a06dcb9b48a41a3a"
+      "bytes": 890262,
+      "sha256": "467030c17440d3ab3ca8eae9bee33a31db0282bfd0c6e4fb7374fd9d451f6986"
     },
     {
       "path": "data/countries/sg_singapore_top1000.csv",
-      "bytes": 895668,
-      "sha256": "a26cff049461eba4f49b3c4df9558610f8c4c2a65d26a8392719f2c97d4e6745"
+      "bytes": 895664,
+      "sha256": "c480cf8ac8249c2c9e9542290d585df07902c3136f2a022e8705f48e4abc409e"
     },
     {
       "path": "data/countries/sk_slovakia_top1000.csv",
-      "bytes": 889743,
-      "sha256": "7edd22e3348366f13e611cd07c28762e3a1cea4968ce01a5ed9da6d5ac16791a"
+      "bytes": 889727,
+      "sha256": "efe0d6c24187915c0a45aaf06cea088ce124ca084397c51285a6e38699690390"
     },
     {
       "path": "data/countries/sv_el_salvador_top1000.csv",
-      "bytes": 895297,
-      "sha256": "04323a18351e448b37496e3910744bec0a86b41c39cc185f30d65f12e54ce960"
+      "bytes": 895281,
+      "sha256": "3258759ef611819915d1f0d11e5e78846b60e47addc0489ab193e889648520c8"
     },
     {
       "path": "data/countries/th_thailand_top1000.csv",
-      "bytes": 917505,
-      "sha256": "dc3a8aba6442496922093e577c22fc9ec786fdea530878a5320bbcda3c9d674b"
+      "bytes": 917484,
+      "sha256": "a8a27e569e42335950b966713c47ad7ea3094b88be053a32ce02a22dfb77681b"
     },
     {
       "path": "data/countries/tr_turkey_top1000.csv",
-      "bytes": 882258,
-      "sha256": "d6b831ec8a5280168e268ce9ed67e9610d55dfdc39b8fa36a6e2d6b1bf023ddf"
+      "bytes": 882232,
+      "sha256": "dba453919f05d3b608a51192bcd6f17797c5da70d5146e433fb2379efc6005ad"
     },
     {
       "path": "data/countries/tw_taiwan_top1000.csv",
-      "bytes": 891093,
-      "sha256": "2079d879e49b7b938a4996f9ae3cdfb298470df09717088e5350feb762b60e2c"
+      "bytes": 891072,
+      "sha256": "2ac07d0ec9d038bf233c51f5982617199de368ad187757d57deb1d5e2360f8e2"
     },
     {
       "path": "data/countries/ua_ukraine_top1000.csv",
-      "bytes": 886732,
-      "sha256": "f651b1899c855304f6e622a4c38ef1d6b7da0efbd975a78b64816efe2aa36db2"
+      "bytes": 886716,
+      "sha256": "5a28ed24d68021ec1926be87408c0d38a6773cd42a858a73af76978d0b4bdde5"
     },
     {
       "path": "data/countries/us_united_states_top1000.csv",
-      "bytes": 912684,
-      "sha256": "aad0d83d8d27c516a1bdc310b22ad26d74d5ec29a939dc59bd4b09a63193533e"
+      "bytes": 912712,
+      "sha256": "edfc832a3d1d58af74bd644c3fc101054b80fa8f831544d8ca0dd029f847ef34"
     },
     {
       "path": "data/countries/uy_uruguay_top1000.csv",
-      "bytes": 888288,
-      "sha256": "346c927224bd95e812895cbed8c0232ea249692daa9f6a34dfcea12a75e2ec98"
+      "bytes": 888278,
+      "sha256": "20b5c43b283ac4e00260a533d1a2021dd1f7f6e1a76c80c8cc120833d1dbf593"
     },
     {
       "path": "data/countries/ve_venezuela_top1000.csv",
-      "bytes": 886493,
-      "sha256": "f4b7f0da7a478c69e16dc21586e7c8e17e5e826de3018f3850976f94d8bbd191"
+      "bytes": 886432,
+      "sha256": "30cf1072ed9e9e5a3f12d698bb050411325de1656cf7e00dd20849a72c3f6ac2"
     },
     {
       "path": "data/countries/vn_vietnam_top1000.csv",
-      "bytes": 907944,
-      "sha256": "596bdba7e1b1a4e3627d97d7898064ebeae5abf9eeacd5557e8dc8568eb9d19c"
+      "bytes": 907925,
+      "sha256": "9436a654e1327dc3b7ae88f3292502ed8a8cc14f9b117c05f20ed3b60870e77d"
     },
     {
       "path": "data/countries/za_south_africa_top1000.csv",
-      "bytes": 908583,
-      "sha256": "ba84cbedea6df12f4b9ae74b859106148952088a69c91f10fef8e424107e49df"
+      "bytes": 909865,
+      "sha256": "05880f5e26bf6d4612ca292aadbd66a2230555f643668b07163e69ca66537e1f"
     },
     {
       "path": "data/coverage_report.csv",
@@ -13228,13 +13228,13 @@
     },
     {
       "path": "data/video_games/video_game_music_10000.csv",
-      "bytes": 2153365,
-      "sha256": "ad98a9d77ac2a26b2abf8bf2c03f63f822d56793bb4059b25d7042baeceeb73d"
+      "bytes": 2289050,
+      "sha256": "fe0a6fd132d6211a6dc2296cd815d1f4ab5153d1cbe6445a065c8d493caff05f"
     },
     {
       "path": "data/vocaloid/vocaloid_originals_youtube_views.csv.gz",
-      "bytes": 36595191,
-      "sha256": "f0809550bafe9f09df12f6f69f1648984776ff17648d4603b2e197d315102681"
+      "bytes": 36593133,
+      "sha256": "ee2b076a96e74d33d5dc936c79d9a42e99ab34fe1b9091f61393a04a76c65711"
     },
     {
       "path": "data/vocaloid_covers/vocaloid_covers_part_001.csv",
