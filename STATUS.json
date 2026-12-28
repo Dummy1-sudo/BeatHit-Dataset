@@ -168,19 +168,19 @@
     },
     "video_game_music": {
       "target": 10000,
-      "materialized_rows": 2723,
+      "materialized_rows": 2714,
       "complete": false,
       "builder_revision": "parallel-workers-v1",
       "metric_coverage": {
         "listenbrainz_tag_popularity_percent": 2228,
-        "spotify_popularity": 495
+        "spotify_popularity": 486
       },
       "notes": [
         "The direct Wikidata video-game query is attempted first; the last successful top-game ranking is cached for later runs.",
         "Movie/television/anime soundtracks, licensed compilations, tribute releases, piano collections, music-box albums, cover albums, and generic remix albums are rejected.",
         "Each row records whether the game association came from an official soundtrack album, franchise artist, explicit track-title reference, high-confidence Wikidata match, or a ListenBrainz release-group game tag paired with an explicit soundtrack release.",
         "Selection preserves game breadth, then allows up to 25 source-backed recordings per game; final rows are sorted by popularity evidence.",
-        "ranked_games=10000; catalog_soundtrack_candidates=701; listenbrainz_candidates=3051; listenbrainz_added=2228; unique_games=434; fallback_unique=91; fallback_additional=274; rows=2723"
+        "ranked_games=10000; catalog_soundtrack_candidates=701; listenbrainz_candidates=3051; listenbrainz_added=2228; unique_games=434; fallback_unique=92; fallback_additional=265; rows=2714"
       ]
     },
     "internet_native": {
@@ -258,7 +258,7 @@
     },
     "children_childhood": {
       "target": 10000,
-      "materialized_rows": 5976,
+      "materialized_rows": 6009,
       "complete": false,
       "builder_revision": "parallel-workers-v1",
       "metric_coverage": {},
@@ -266,7 +266,7 @@
         "Quebec age-0-12 childhood scope; observation window 2016-2026.",
         "Global generic children's-music rows are not accepted without curated Quebec/franchise exposure evidence.",
         "Primary discovery sources: Canadian Apple storefront and Canada-region YouTube Music child queries; no fabricated quota padding.",
-        "existing_qualified=5198; apple_candidates=2798; youtube_candidates=919"
+        "existing_qualified=5199; apple_candidates=3916; youtube_candidates=914"
       ]
     },
     "unserious": {
