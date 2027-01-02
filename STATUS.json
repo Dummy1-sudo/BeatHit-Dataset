@@ -41,8 +41,8 @@
       "complete": false,
       "builder_revision": "parallel-workers-v1",
       "metric_coverage": {
-        "anime_popularity_proxy": 3714,
-        "myanimelist_members_snapshot": 3346,
+        "anime_popularity_proxy": 3712,
+        "myanimelist_members_snapshot": 3348,
         "spotify_chart_streams_snapshot": 4,
         "spotify_popularity": 600,
         "spotify_streams": 5,
@@ -168,11 +168,11 @@
     },
     "video_game_music": {
       "target": 10000,
-      "materialized_rows": 2713,
+      "materialized_rows": 759,
       "complete": false,
       "builder_revision": "parallel-workers-v1",
       "metric_coverage": {
-        "listenbrainz_tag_popularity_percent": 2228,
+        "listenbrainz_tag_popularity_percent": 274,
         "spotify_popularity": 485
       },
       "notes": [
@@ -180,7 +180,7 @@
         "Movie/television/anime soundtracks, licensed compilations, tribute releases, piano collections, music-box albums, cover albums, and generic remix albums are rejected.",
         "Each row records whether the game association came from an official soundtrack album, franchise artist, explicit track-title reference, high-confidence Wikidata match, or a ListenBrainz release-group game tag paired with an explicit soundtrack release.",
         "Selection preserves game breadth, then allows up to 25 source-backed recordings per game; final rows are sorted by popularity evidence.",
-        "ranked_games=10000; catalog_soundtrack_candidates=701; listenbrainz_candidates=3051; listenbrainz_added=2228; unique_games=433; fallback_unique=93; fallback_additional=265; rows=2713"
+        "ranked_games=10000; catalog_soundtrack_candidates=701; listenbrainz_candidates=278; listenbrainz_added=274; unique_games=345; fallback_unique=93; fallback_additional=265; rows=759"
       ]
     },
     "internet_native": {
@@ -258,7 +258,7 @@
     },
     "children_childhood": {
       "target": 10000,
-      "materialized_rows": 5962,
+      "materialized_rows": 6047,
       "complete": false,
       "builder_revision": "parallel-workers-v1",
       "metric_coverage": {},
@@ -266,7 +266,7 @@
         "Quebec age-0-12 childhood scope; observation window 2017-2027.",
         "Global generic children's-music rows are not accepted without curated Quebec/franchise exposure evidence.",
         "Primary discovery sources: Canadian Apple storefront and Canada-region YouTube Music child queries; no fabricated quota padding.",
-        "existing_qualified=5149; apple_candidates=3338; youtube_candidates=933"
+        "existing_qualified=5194; apple_candidates=3770; youtube_candidates=935"
       ]
     },
     "unserious": {
@@ -304,11 +304,11 @@
     },
     "vocaloid": {
       "target": "every VocaDB Original voice-synth song with a resolved official Original YouTube PV, ordered by views",
-      "materialized_rows": 238804,
+      "materialized_rows": 238808,
       "complete": false,
       "builder_revision": "parallel-workers-v1",
       "metric_coverage": {
-        "youtube_views": 238804
+        "youtube_views": 238808
       },
       "notes": [
         "VocaDB-only classification and metadata; official YouTube Data API view counts only.",
@@ -342,7 +342,7 @@
     },
     "countries": {
       "target": "1,000 per detected Spotify regional market (76 detected this run)",
-      "materialized_rows": 75246,
+      "materialized_rows": 75245,
       "complete": false,
       "builder_revision": "parallel-workers-v1",
       "metric_coverage": {
